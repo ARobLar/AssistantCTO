@@ -1,0 +1,12 @@
+name = "assistant-cto"
+main = "src/worker.ts"
+compatibility_date = "2025-04-07"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+# Set ANTHROPIC_API_KEY via: wrangler secret put ANTHROPIC_API_KEY
+
+[[kv_namespaces]]
+binding = "SESSIONS"
+id = "PLACEHOLDER_KV_ID"
+preview_id = "PLACEHOLDER_KV_PREVIEW_ID"
